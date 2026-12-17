@@ -11,7 +11,7 @@ tags:
 
 Some parameters can be supplied as an exact string value as well as a pattern supporting wildcards. The wildcard pattern works the same way as the Microsoft Windows supports file search: '?' must match one character, '\*' can match any character. 
 Note that this is different from the SQL wildcards, so don't use their interpretation.
-In addition, the comma (`,`) can be used to supply a list of values.
+In addition, the comma (`,`) can be used to supply a list of values. This applies to pattern parameters only; id lists such as [[./Parameters/ConnectionIds|ConnectionIds]] and [[./Parameters/AssetIds|AssetIds]] do not accept a comma-separated string.
 
 For example, this is denoted by the name of the parameter, e.g. [[./Parameters/AssetTableNamePattern|AssetTableNamePattern]] is the string or pattern that must match the `AssetTableName`. 
 
