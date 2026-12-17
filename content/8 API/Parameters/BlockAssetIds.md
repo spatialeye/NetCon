@@ -1,7 +1,7 @@
 ---
 title: BlockAssetIds
-description: A list of [[AssetIds (Parameter)|AssetIds (Parameter)]] that will be used as block criteria in the trace. Matches are excluded.
-Type: string
+description: A list of [[AssetIds|AssetIds]] that will be used as block criteria in the trace. Matches are excluded.
+Type: long[]
 Order: 999
 Mandatory: false
 permalink:
@@ -14,7 +14,7 @@ tags:
 ---
 # BlockAssetIds
 
-Type of: _string_
+Type of: _long[]_
 Unique: __
 
-A list of [[AssetIds (Parameter)|AssetIds (Parameter)]] that will be used as block criteria in the trace. Matches are excluded.
+A list of [[AssetIds|AssetIds]] that will be used as block criteria in the trace. Matches are excluded.

@@ -1,7 +1,7 @@
 ---
 title: TraceMarker
-description: TraceMarker enumerator showing a special marking of this connection in the trace results. '0' = none, '1' = matching start criteria, '2' = matching yield criteria, '3' = both. Other values are '4' = waypoint, '16' = make barring and '32' = make conducting.
-Type: integer
+description: The special role of this connection in the trace results, as the marker name, for example 'Start', 'Stop', 'Yield', 'MakeBarring', 'MakeConducting' or 'Alternative'. Combined markers are separated by a comma, for example 'Yield, Alternative'. Absent when the connection has no special role.
+Type: string
 Order: 999
 Unique: false
 permalink:
@@ -14,9 +14,8 @@ tags:
 ---
 # TraceMarker
 
-Type of: _integer_
-_
+Type of: _string_
 
-TraceMarker enumerator showing a special marking of this connection in the trace results. '0' = none, '1' = matching start criteria, '2' = matching yield criteria, '3' = both. Other values are '4' = waypoint, '16' = make barring and '32' = make conducting.
+The special role of this connection in the trace results, as the marker name, for example 'Start', 'Stop', 'Yield', 'MakeBarring', 'MakeConducting' or 'Alternative'. Combined markers are separated by a comma, for example 'Yield, Alternative'. Absent when the connection has no special role.
 
-See also [[../../../6 Use/Enumerators/NetCon TraceMarker Enumerator|NetCon TraceMarker Enumerator]]. The values 'make barring' and 'make conducting' indicate for the network operator what to do with an [[../../../6 Use/NetCon Portal/NetCon Portal - 3.1 Outage Impact Analysis|NetCon Portal - 3.1 Outage Impact Analysis]].
+See also [[../../../6 Use/Enumerators/NetCon TraceMarker Enumerator|NetCon TraceMarker Enumerator]] for all markers and their numeric values. 'Alternative' marks the connections of an alternative path, see [[../../Parameters/IncludeAlternatives|IncludeAlternatives]]. The values 'make barring' and 'make conducting' indicate for the network operator what to do with an [[../../../6 Use/NetCon Portal/NetCon Portal - 3.1 Outage Impact Analysis|NetCon Portal - 3.1 Outage Impact Analysis]].

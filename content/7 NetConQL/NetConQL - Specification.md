@@ -10,7 +10,7 @@ tags:
 # NetConQL - Specification
 
 This pages provides the query language specification.
-In this language, one can optionally use braces '(' and ')' to clarify the scope. If no braces are provided, the interpretation will be quite normal, in that NOT is applied to the predicate it is in front of, then OR, and then AND.
+In this language, one can optionally use braces '(' and ')' to clarify the scope. If no braces are provided, the interpretation is the same as in PostgreSQL: NOT is applied to the predicate it is in front of, then AND, and then OR. So `a AND b OR c` means `(a AND b) OR c`, and `a OR b AND c` means `a OR (b AND c)`. In earlier versions, an AND took everything after it as its right operand, so `a AND b OR c` meant `a AND (b OR c)`; add braces to an existing expression if it relied on that.
 
 
 	<Query> ::= <SelectQuery> [ UNION <SelectQuery> ]

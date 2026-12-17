@@ -1,7 +1,7 @@
 ---
 title: BlockConnectionIds
 description: Same as [[ConnectionIds|ConnectionIds]] and used to determine the block criteria used in the trace.
-Type: long
+Type: long[]
 Order: 10
 Mandatory: false
 permalink:
@@ -14,7 +14,7 @@ tags:
 ---
 # BlockConnectionIds
 
-Type of: _long_
+Type of: _long[]_
 Unique: __
 
 Same as [[ConnectionIds|ConnectionIds]] and used to determine the block criteria used in the trace.

@@ -1,6 +1,6 @@
 ---
 title: AssetHierarchyPattern
-description: "[[NetConQL - Specification|NetConQL - Specification]] expression for AssetHierarchy properties, for example `substation.id=3,4 OR installation.id=17`. If enrichment is used, for other properties may be added such as substation.name, and the expression could be `substation.name=*FIELDS OR installation.id=17` which will match any substation whose name ends in FIELDS or has installation.id=17."
+description: '[[NetConQL - Specification|NetConQL - Specification]] expression for AssetHierarchy properties, with `->` between the level and its property, for example `substation->(id=3 OR id=4) OR installation->id=17`. The dotted form of the AssetHierarchy result itself, such as `substation.id=3`, does not work here. A number in quotes, such as `substation->id="3"`, is text and does not match a numeric id. If enrichment is used, other properties may be added such as the name of a substation, and the expression could be `substation->name=*FIELDS OR installation->id=17`, which matches any connection in a substation whose name ends in FIELDS or in installation 17.'
 Type: string
 Order: 999
 Mandatory: false
@@ -18,4 +18,4 @@ tags:
 Type of: _string_
 Unique: __
 
-[[NetConQL - Specification|NetConQL - Specification]] expression for AssetHierarchy properties, for example `substation.id=3,4 OR installation.id=17`. If enrichment is used, for other properties may be added such as substation.name, and the expression could be `substation.name=*FIELDS OR installation.id=17` which will match any substation whose name ends in FIELDS or has installation.id=17.
+[[NetConQL - Specification|NetConQL - Specification]] expression for AssetHierarchy properties, with `->` between the level and its property, for example `substation->(id=3 OR id=4) OR installation->id=17`. The dotted form of the AssetHierarchy result itself, such as `substation.id=3`, does not work here. A number in quotes, such as `substation->id="3"`, is text and does not match a numeric id. If enrichment is used, other properties may be added such as the name of a substation, and the expression could be `substation->name=*FIELDS OR installation->id=17`, which matches any connection in a substation whose name ends in FIELDS or in installation 17.
