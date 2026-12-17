@@ -23,3 +23,5 @@ TraceMarkers mark a special role of connections in path results when tracing.
 | 16  | MakeBarring    | Trace has overriden the barrier state to barring.                  |
 | 32  | MakeConducting | Trace has overriden the barrier state to conducting.               |
 | 64  | Alternative    | An alternative path to a shortest path that is the end of a trace. |
+
+Markers are flags and can combine: the value is the sum of the ids. The API writes a combination as the names separated by a comma, for example `Yield, Alternative` (68). The combinations 3 and 5 have their own name. Alternative is only used when a trace-out is asked for alternative paths, see [[../../8 API/Parameters/IncludeAlternatives|IncludeAlternatives]].
