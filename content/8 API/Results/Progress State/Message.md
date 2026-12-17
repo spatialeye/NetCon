@@ -1,6 +1,6 @@
 ---
 title: Message
-description: Last message provided as logging information for this result or state. If a query has been performed well, this is the NetConQL description of the optimized query.
+description: Last message provided as logging information for this result or state. If a query has been performed well, this is the NetConQL description of the optimized query. Warnings about the request, if any, come first, one per line.
 Type: string
 Order: 999
 Unique: false
@@ -16,7 +16,7 @@ tags:
 
 Type of: _string_
 
-Last message provided as logging information for this result or state. If a query has been performed well, this is the NetConQL description of the optimized query.
+Last message provided as logging information for this result or state. If a query has been performed well, this is the NetConQL description of the optimized query. Warnings about the request, if any, come first, one per line.
 
 
 
